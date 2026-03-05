@@ -1,0 +1,64 @@
+/* ====== Global layout tweaks ====== */
+.block-container {
+  padding-top: 1.2rem;
+  padding-bottom: 2rem;
+  max-width: 1200px;
+}
+
+/* Make headings slightly tighter */
+h1, h2, h3 {
+  letter-spacing: -0.3px;
+}
+
+/* ====== Sidebar polish ====== */
+section[data-testid="stSidebar"] {
+  border-right: 1px solid rgba(0,0,0,0.08);
+}
+
+section[data-testid="stSidebar"] .block-container {
+  padding-top: 1rem;
+}
+
+/* ====== Card-like containers ====== */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+  border-radius: 16px !important;
+  border: 1px solid rgba(0,0,0,0.08) !important;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06) !important;
+}
+
+/* ====== Buttons ====== */
+.stButton > button {
+  border-radius: 12px !important;
+  padding: 0.55rem 1rem !important;
+  border: 1px solid rgba(0,0,0,0.12) !important;
+}
+
+.stButton > button:hover {
+  transform: translateY(-1px);
+  transition: 120ms ease-in-out;
+}
+
+/* ====== Text inputs & selectboxes ====== */
+div[data-baseweb="input"] > div,
+div[data-baseweb="select"] > div {
+  border-radius: 12px !important;
+}
+
+/* ====== Metrics & info boxes ====== */
+div[data-testid="stMetric"] {
+  background: rgba(0,0,0,0.02);
+  border: 1px solid rgba(0,0,0,0.06);
+  border-radius: 14px;
+  padding: 12px;
+}
+
+/* ====== Expander style ====== */
+details {
+  border-radius: 14px !important;
+  border: 1px solid rgba(0,0,0,0.08) !important;
+  padding: 0.4rem 0.8rem !important;
+}
+
+details summary {
+  font-weight: 600;
+}
